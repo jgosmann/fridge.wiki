@@ -1,0 +1,1 @@
+[Create diff function](https://github.com/jgosmann/fridge/issues/10) to know what changed in the directory and to check before checkout what changes would be overwritten. Also use that to prevent empty commits.
